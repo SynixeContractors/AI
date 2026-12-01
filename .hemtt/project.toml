@@ -1,0 +1,25 @@
+name = "Synixe AI"
+author = "Synixe Contractors"
+prefix = "synixe_ai"
+mainprefix = "s"
+
+[hemtt.launch.default]
+workshop = [
+    "3499977893", # ADT
+    "450814997", # CBA
+    "463939057", # ACE3
+    "1779063631", # Zeus Enhanced
+
+    "synixe:@arc",
+    "synixe:@synixe_equipment",
+]
+dlc = [
+    "ws",
+    "rf",
+]
+
+[hemtt.launch.drongo]
+extends = "default"
+workshop = [
+    "3456575967", # Drongo
+]
